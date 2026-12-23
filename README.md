@@ -2,6 +2,8 @@
 
 An interactive web application helping students explore bachelor's and master's degree pathways across India after 12th grade and graduation. It provides a flexible guide and maps out typical next steps, expected salary ranges, career demand, and eligibility criteria for various streams including PCM, PCB, Commerce, and Humanities.
 
+**Live site:** https://digital-builds-in.github.io/Degree-Roadmap-India/
+
 ## Features
 
 - **Degree Map by Stream**: Interactive visualization of pathways categorized by subject streams (PCM, PCB, Commerce, Humanities).
