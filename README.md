@@ -1,4 +1,4 @@
-# After 12th Roadmap
+# Degree Roadmap
 
 An interactive web application helping students explore bachelor's and master's degree pathways across India after 12th grade and graduation. It provides a flexible guide and maps out typical next steps, expected salary ranges, career demand, and eligibility criteria for various streams including PCM, PCB, Commerce, and Humanities.
 
