@@ -1,6 +1,6 @@
 # Degree Roadmap
 
-An interactive web application helping students explore bachelor's and master's degree pathways across India after 12th grade and graduation. It provides a flexible guide and maps out typical next steps, expected salary ranges, career demand, and eligibility criteria for various streams including PCM, PCB, Commerce, and Humanities.
+An interactive web application helping students explore bachelor's and master's degree pathways across India after 12th grade and graduation. It provides a flexible guide and maps out typical next steps, rough salary estimates, career demand, and eligibility criteria for various streams including PCM, PCB, Commerce, and Humanities.
 
 **Live site:** https://digital-builds-in.github.io/Degree-Roadmap-India/
 
@@ -18,7 +18,21 @@ An interactive web application helping students explore bachelor's and master's 
 
 ## Data
 
-The roadmap data is stored in `data.json`, making it easy to update or connect to a dynamic API backend in the future.
+The roadmap data is stored in `data.json`.
+
+### What is and is not verified
+
+- `sources` lists what has been checked against an outside page, with the date, the year it applies to and its limits. Most sources confirm only that an entrance exam exists and which courses use it.
+- **Salary and demand figures have no recorded source.** Treat them as rough estimates.
+- Eligibility marks, durations and institute lists are mostly unchecked. Confirm them with the admitting university or regulator.
+
+To add a source, add an entry to `sources` with `name`, `url` (https), `checked` (YYYY-MM-DD), `year`, `confirms`, `limits`, and either `examMatch` or `entries`.
+
+## Tests
+
+```bash
+node --test tests/*.test.mjs
+```
 
 ## Local Development
 

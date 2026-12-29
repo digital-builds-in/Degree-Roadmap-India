@@ -1,5 +1,79 @@
 {
  "updated": "9 Nov 2026",
+ "sources": [
+ {
+  "id": "jee",
+  "name": "NTA: JEE (Main)",
+  "url": "https://jeemain.nta.nic.in/",
+  "examMatch": "JEE Main",
+  "year": "2026",
+  "checked": "2026-12-29",
+  "confirms": "NTA runs JEE (Main). Paper 1 is for B.E./B.Tech and Paper 2 for B.Arch./B.Planning.",
+  "limits": "Does not confirm this card's eligibility marks, institutes, duration, pay or demand."
+ },
+ {
+  "id": "neet",
+  "name": "NTA: NEET (UG)",
+  "url": "https://neet.nta.nic.in/",
+  "examMatch": "NEET[- ]?\\(?UG",
+  "year": "2026",
+  "checked": "2026-12-29",
+  "confirms": "NEET (UG) is used for MBBS, BAMS, BUMS, BSMS and BHMS admissions, among other medical courses.",
+  "limits": "Does not confirm this card's eligibility marks, institutes, duration, pay or demand."
+ },
+ {
+  "id": "cuet",
+  "name": "NTA: CUET (UG)",
+  "url": "https://cuet.nta.nic.in/",
+  "examMatch": "CUET[- ]?\\(?UG",
+  "year": "2026",
+  "checked": "2026-12-29",
+  "confirms": "NTA conducts CUET for undergraduate admissions. Each university decides which courses use it.",
+  "limits": "Does not confirm this card's eligibility marks, institutes, duration, pay or demand."
+ },
+ {
+  "id": "clat",
+  "name": "Consortium of National Law Universities",
+  "url": "https://consortiumofnlus.ac.in/",
+  "examMatch": "\\bCLAT\\b",
+  "year": "2027",
+  "checked": "2026-12-29",
+  "confirms": "The Consortium of National Law Universities runs CLAT.",
+  "limits": "Does not confirm this card's eligibility marks, institutes, duration, pay or demand."
+ },
+ {
+  "id": "uceed",
+  "name": "IIT Bombay: UCEED",
+  "url": "https://www.uceed.iitb.ac.in/",
+  "examMatch": "UCEED",
+  "year": "2027",
+  "checked": "2026-12-29",
+  "confirms": "UCEED is an entrance exam for Bachelor of Design programmes.",
+  "limits": "Does not confirm this card's eligibility marks, institutes, duration, pay or demand."
+ },
+ {
+  "id": "iat",
+  "name": "IISER Admissions",
+  "url": "https://www.iiseradmission.in/",
+  "examMatch": "\\bIAT\\b|IISER Aptitude",
+  "year": "2027",
+  "checked": "2026-12-29",
+  "confirms": "IISERs admit through the IISER Aptitude Test, including to the 5-year BS-MS.",
+  "limits": "Does not confirm this card's eligibility marks, institutes, duration, pay or demand."
+ },
+ {
+  "id": "aesi",
+  "name": "Aeronautical Society of India (Wikipedia summary)",
+  "url": "https://en.wikipedia.org/wiki/Aeronautical_Society_of_India",
+  "entries": [
+   "btech_aero"
+  ],
+  "year": "from 2013",
+  "checked": "2026-12-29",
+  "confirms": "AMAeSI recognition applies only to people registered on or before 31 May 2013.",
+  "limits": "A secondary source. Confirm with the Ministry of Education or AICTE."
+ }
+],
  "degrees": [
   {
    "id": "btech",
@@ -40,7 +114,7 @@
    "n": "B.Tech Aerospace / Aeronautical",
    "full": "B.Tech / B.E. in Aeronautical or Aerospace Engineering (plus Avionics)",
    "yrs": "4",
-   "exam": "JEE Main & Advanced, State CETs, AMAeSI (AeSI) route",
+   "exam": "JEE Main & Advanced, State CETs",
    "elig": "10+2 with Physics, Chemistry, and Mathematics (PCM).",
    "desc": "Design, test and maintain aircraft (aeronautical) and spacecraft/launch vehicles (astronautical/aerospace).",
    "path": "Aerodynamicist, propulsion engineer, avionics engineer, aircraft maintenance/design at ISRO, DRDO, HAL, Airbus, Boeing or private space startups.",
@@ -3308,6 +3382,7 @@
   }
  ],
  "notes": {
+  "btech_aero": "The Aeronautical Society of India associate membership (AMAeSI) is not listed as a route here: it is not treated as equivalent to a B.E./B.Tech for people who registered after 31 May 2013.",
   "btech": "Official JEE / AICTE entry is 10+2 PCM; some bridge routes exist for specific branches.",
   "barch": "Only Council of Architecture registered graduates can practise as architects.",
   "mbbs": "NEET-UG is the single national entrance. Check NMC rules for current eligibility.",

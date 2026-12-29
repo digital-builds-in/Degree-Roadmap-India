@@ -375,7 +375,7 @@ html.anim .reveal.in{opacity:1;transform:none}
 
 /* ======================================================================
    Detail dialog: structured, editorial layout
-   h2 title > h3 section > h4 card title > h5 field label
+   h2 title > h3 section > h4 card title or field label
    ====================================================================== */
 .dhead{position:relative;overflow:hidden;margin:13px 0;padding:21px 21px 21px 26px;border:1px solid var(--cb,var(--line));border-radius:21px;background:var(--ct,var(--soft));background:linear-gradient(135deg,color-mix(in srgb,var(--c,var(--pcm)) 18%,var(--card)) 0%,var(--card) 75%)}
 .dhead::before{content:"";position:absolute;left:0;top:0;bottom:0;width:5px;background:var(--c,var(--pcm))}
@@ -394,7 +394,7 @@ html.anim .reveal.in{opacity:1;transform:none}
 .factbox{border:1px solid var(--line);border-radius:13px;background:var(--soft);padding:0 21px}
 .fact{padding:13px 0;border-bottom:1px solid var(--line)}
 .fact:last-child{border-bottom:0}
-#dlg .fact h5{margin:0 0 5px;color:var(--mut);font:700 .786rem var(--bf);text-transform:uppercase;letter-spacing:.11em}
+#dlg .fact h4{margin:0 0 5px;color:var(--mut);font:700 .786rem var(--bf);text-transform:uppercase;letter-spacing:.11em}
 .fact p{margin:0;font-size:1rem;line-height:1.6;overflow-wrap:break-word}
 .pills{display:flex;flex-wrap:wrap;gap:8px;margin:0;padding:0;list-style:none}
 .pills li{padding:8px 13px;border:1px solid var(--line);border-radius:999px;background:var(--soft);font-size:.887rem;line-height:1.35;font-weight:600;overflow-wrap:anywhere}
@@ -422,3 +422,9 @@ html.anim .reveal.in{opacity:1;transform:none}
 .qnone,.qmore{padding:13px;color:var(--mut);font-size:.887rem}
 @media(max-width:640px){.quick input{padding-left:44px}.qres{max-height:50vh}}
 .quick{scroll-margin-top:72px}
+
+/* sources */
+.srclist{list-style:none;margin:0;padding:0;display:grid;gap:12px}
+.srclist a{display:inline-block;min-height:24px;color:var(--ink);font-weight:700;text-decoration:underline;overflow-wrap:anywhere}
+.srclist p{margin:2px 0}
+.srclist small{display:block;color:var(--mut)}
