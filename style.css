@@ -429,3 +429,4 @@ html.anim .reveal.in{opacity:1;transform:none}
 .srclist p{margin:2px 0}
 .srclist small{display:block;color:var(--mut)}
 html.lock .quick{z-index:1}
+.dsec,.qa,.qa details{min-width:0}.qa p,.qa summary{overflow-wrap:anywhere}

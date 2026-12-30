@@ -520,6 +520,7 @@
       if (routes.length) nodes.push(sec('🎓', 'Common bachelor\'s routes into this', E('div', { class: 'chips' }, ...routes.map(did => chip(DG.get(did).n, () => openView(() => degreeView(did)), ST[streamsOf(did)[0]] && ST[streamsOf(did)[0]].c)))));
       if (sIdx.length) nodes.push(sec('🗺️', 'Show it in the Master\'s map', E('div', { class: 'chips' }, ...sIdx.map(i => chip(MST[i].e + ' ' + MST[i].n, () => { closeDlg(false); showTab(1); flowM.go(i, id); }, MST[i].c)))));
       if (m.cbseRef) nodes.push(E('p', { class: 'ref' }, E('b', { text: 'Compendium number (not checked): ' }), m.cbseRef));
+      if (NOTES[id]) nodes.push(sec('💡', 'Good to know', E('p', { text: NOTES[id] })));
       nodes.push(sourcesSec(id, m.exam));
       nodes.push(E('p', { class: 'note', text: ELIG_NOTE + ' ' + NOTICE }));
       return { nodes };

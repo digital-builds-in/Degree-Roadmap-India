@@ -1,79 +1,163 @@
 {
- "updated": "9 Nov 2026",
+ "updated": "30 Dec 2026",
  "sources": [
- {
-  "id": "jee",
-  "name": "NTA: JEE (Main)",
-  "url": "https://jeemain.nta.nic.in/",
-  "examMatch": "JEE Main",
-  "year": "2026",
-  "checked": "2026-12-29",
-  "confirms": "NTA runs JEE (Main). Paper 1 is for B.E./B.Tech and Paper 2 for B.Arch./B.Planning.",
-  "limits": "Does not confirm this card's eligibility marks, institutes, duration, pay or demand."
- },
- {
-  "id": "neet",
-  "name": "NTA: NEET (UG)",
-  "url": "https://neet.nta.nic.in/",
-  "examMatch": "NEET[- ]?\\(?UG",
-  "year": "2026",
-  "checked": "2026-12-29",
-  "confirms": "NEET (UG) is used for MBBS, BAMS, BUMS, BSMS and BHMS admissions, among other medical courses.",
-  "limits": "Does not confirm this card's eligibility marks, institutes, duration, pay or demand."
- },
- {
-  "id": "cuet",
-  "name": "NTA: CUET (UG)",
-  "url": "https://cuet.nta.nic.in/",
-  "examMatch": "CUET[- ]?\\(?UG",
-  "year": "2026",
-  "checked": "2026-12-29",
-  "confirms": "NTA conducts CUET for undergraduate admissions. Each university decides which courses use it.",
-  "limits": "Does not confirm this card's eligibility marks, institutes, duration, pay or demand."
- },
- {
-  "id": "clat",
-  "name": "Consortium of National Law Universities",
-  "url": "https://consortiumofnlus.ac.in/",
-  "examMatch": "\\bCLAT\\b",
-  "year": "2027",
-  "checked": "2026-12-29",
-  "confirms": "The Consortium of National Law Universities runs CLAT.",
-  "limits": "Does not confirm this card's eligibility marks, institutes, duration, pay or demand."
- },
- {
-  "id": "uceed",
-  "name": "IIT Bombay: UCEED",
-  "url": "https://www.uceed.iitb.ac.in/",
-  "examMatch": "UCEED",
-  "year": "2027",
-  "checked": "2026-12-29",
-  "confirms": "UCEED is an entrance exam for Bachelor of Design programmes.",
-  "limits": "Does not confirm this card's eligibility marks, institutes, duration, pay or demand."
- },
- {
-  "id": "iat",
-  "name": "IISER Admissions",
-  "url": "https://www.iiseradmission.in/",
-  "examMatch": "\\bIAT\\b|IISER Aptitude",
-  "year": "2027",
-  "checked": "2026-12-29",
-  "confirms": "IISERs admit through the IISER Aptitude Test, including to the 5-year BS-MS.",
-  "limits": "Does not confirm this card's eligibility marks, institutes, duration, pay or demand."
- },
- {
-  "id": "aesi",
-  "name": "Aeronautical Society of India (Wikipedia summary)",
-  "url": "https://en.wikipedia.org/wiki/Aeronautical_Society_of_India",
-  "entries": [
-   "btech_aero"
-  ],
-  "year": "from 2013",
-  "checked": "2026-12-29",
-  "confirms": "AMAeSI recognition applies only to people registered on or before 31 May 2013.",
-  "limits": "A secondary source. Confirm with the Ministry of Education or AICTE."
- }
-],
+  {
+   "id": "jee",
+   "name": "NTA: JEE (Main)",
+   "url": "https://jeemain.nta.nic.in/",
+   "examMatch": "JEE Main",
+   "year": "2026",
+   "checked": "2026-12-29",
+   "confirms": "NTA runs JEE (Main). Paper 1 is for B.E./B.Tech and Paper 2 for B.Arch./B.Planning.",
+   "limits": "Does not confirm this card's eligibility marks, institutes, duration, pay or demand."
+  },
+  {
+   "id": "neet",
+   "name": "NTA: NEET (UG)",
+   "url": "https://neet.nta.nic.in/",
+   "examMatch": "NEET[- ]?\\(?UG",
+   "year": "2026",
+   "checked": "2026-12-29",
+   "confirms": "NEET (UG) is used for MBBS, BAMS, BUMS, BSMS and BHMS admissions, among other medical courses.",
+   "limits": "Does not confirm this card's eligibility marks, institutes, duration, pay or demand."
+  },
+  {
+   "id": "cuet",
+   "name": "NTA: CUET (UG)",
+   "url": "https://cuet.nta.nic.in/",
+   "examMatch": "CUET[- ]?\\(?UG",
+   "year": "2026",
+   "checked": "2026-12-29",
+   "confirms": "NTA conducts CUET for undergraduate admissions. Each university decides which courses use it.",
+   "limits": "Does not confirm this card's eligibility marks, institutes, duration, pay or demand."
+  },
+  {
+   "id": "clat",
+   "name": "Consortium of National Law Universities",
+   "url": "https://consortiumofnlus.ac.in/",
+   "examMatch": "\\bCLAT\\b",
+   "year": "2027",
+   "checked": "2026-12-29",
+   "confirms": "The Consortium of National Law Universities runs CLAT.",
+   "limits": "Does not confirm this card's eligibility marks, institutes, duration, pay or demand."
+  },
+  {
+   "id": "uceed",
+   "name": "IIT Bombay: UCEED",
+   "url": "https://www.uceed.iitb.ac.in/",
+   "examMatch": "UCEED",
+   "year": "2027",
+   "checked": "2026-12-29",
+   "confirms": "UCEED is an entrance exam for Bachelor of Design programmes.",
+   "limits": "Does not confirm this card's eligibility marks, institutes, duration, pay or demand."
+  },
+  {
+   "id": "iat",
+   "name": "IISER Admissions",
+   "url": "https://www.iiseradmission.in/",
+   "examMatch": "\\bIAT\\b|IISER Aptitude",
+   "year": "2027",
+   "checked": "2026-12-29",
+   "confirms": "IISERs admit through the IISER Aptitude Test, including to the 5-year BS-MS.",
+   "limits": "Does not confirm this card's eligibility marks, institutes, duration, pay or demand."
+  },
+  {
+   "id": "aesi",
+   "name": "Aeronautical Society of India (Wikipedia summary)",
+   "url": "https://en.wikipedia.org/wiki/Aeronautical_Society_of_India",
+   "entries": [
+    "btech_aero"
+   ],
+   "year": "from 2013",
+   "checked": "2026-12-29",
+   "confirms": "AMAeSI recognition applies only to people registered on or before 31 May 2013.",
+   "limits": "A secondary source. Confirm with the Ministry of Education or AICTE."
+  },
+  {
+   "id": "coa-acpc",
+   "name": "ACPC Gujarat: B.Arch admission notice (government)",
+   "url": "https://cdnbbsr.s3waas.gov.in/s35938b4d054136e5d59ada6ec9c295d7a/uploads/2026/05/202605191382618910.pdf",
+   "entries": [
+    "barch"
+   ],
+   "year": "2026-27",
+   "checked": "2026-12-30",
+   "confirms": "B.Arch needs Physics and Mathematics plus one listed subject at 10+2 with at least 45%, or a diploma with Mathematics; NATA or JEE (Main) Paper 2.",
+   "limits": "One state's admission notice applying national rules. Other states and institutes may add conditions."
+  },
+  {
+   "id": "ncahp-dur",
+   "name": "Careers360: UGC notification on allied health degrees",
+   "url": "https://news.careers360.com/ugc-ncahp-adds-33-new-allied-healthcare-degree-courses-increases-duration-bpt-programmes-homeopathy-ayurveda-unani-universities",
+   "entries": [
+    "bpt",
+    "boptom",
+    "bapsy",
+    "bsw"
+   ],
+   "year": "from August 2026",
+   "checked": "2026-12-30",
+   "confirms": "Reports that physiotherapy, occupational therapy and optometry degrees now take five years, and lists new degrees.",
+   "limits": "A news report, not the gazette text. Confirm with the college."
+  },
+  {
+   "id": "ncahp-neet",
+   "name": "Careers360: NEET for allied health courses",
+   "url": "https://news.careers360.com/neet-2026-mandatory-for-several-allied-healthcare-courses-ug-pg-ncahp-physiotherapy-curriculum-mbbs-medical-education",
+   "entries": [
+    "bpt",
+    "boptom",
+    "bnut",
+    "bahs"
+   ],
+   "year": "2026-27",
+   "checked": "2026-12-30",
+   "confirms": "Reports that NCAHP requires NEET-UG for physiotherapy, optometry, nutrition and dietetics, dialysis technology and therapy programmes.",
+   "limits": "A news report. It does not list every course that is exempt."
+  },
+  {
+   "id": "ftii",
+   "name": "FTII: admission prospectus",
+   "url": "https://ftii.ac.in/uploads/userfiles/files/Admission_Prospectus_FTII-ET-2025-26.pdf",
+   "entries": [
+    "bfilm",
+    "majmc_cinema"
+   ],
+   "year": "2025-26",
+   "checked": "2026-12-30",
+   "confirms": "FTII courses require a bachelor's degree.",
+   "limits": "Covers FTII only, and the previous admission year."
+  },
+  {
+   "id": "icar-pg",
+   "name": "ICAR: postgraduate admission notice",
+   "url": "https://icar.org.in/sites/default/files/Circulars/Public%20Notice%20PG%20and%20PhD%202026%20Registration%20open.pdf",
+   "entries": [
+    "mscag"
+   ],
+   "year": "2026-27",
+   "checked": "2026-12-30",
+   "confirms": "AIEEA-PG is the ICAR entrance exam for agriculture and allied postgraduate courses.",
+   "limits": "Does not confirm eligibility marks, institutes or pay."
+  },
+  {
+   "id": "jam",
+   "name": "IIT Bombay: JAM 2026",
+   "url": "https://jam2026.iitb.ac.in/",
+   "entries": [
+    "mscphys",
+    "mscchem",
+    "mscmath",
+    "mscds",
+    "mscearth",
+    "mscbio"
+   ],
+   "year": "2026-27",
+   "checked": "2026-12-30",
+   "confirms": "JAM is an entrance exam for postgraduate science programmes at IITs.",
+   "limits": "Does not confirm which paper or degree subjects a programme accepts."
+  }
+ ],
  "degrees": [
   {
    "id": "btech",
@@ -268,7 +352,7 @@
    "full": "Bachelor of Architecture",
    "yrs": "5",
    "exam": "NATA (Council of Architecture), JEE Main Paper 2A",
-   "elig": "10+2 with Physics, Chemistry, and Mathematics (PCM) or 10+3 Diploma with Mathematics as per Council of Architecture (CoA) norms.",
+   "elig": "10+2 with Physics and Mathematics plus one of Chemistry, Biology, Technical Vocational, Computer Science, IT, Informatics Practices, Engineering Graphics or Business Studies (at least 45% aggregate, with reservation relaxation), or a 10+3 Diploma with Mathematics.",
    "desc": "Plan buildings, urban spaces and sustainable built environments governed under the Architects Act, 1972.",
    "path": "Licensed Architect (registered with Council of Architecture), urban designer, BIM specialist, sustainable design consultant.",
    "pay": "₹3–6 LPA (entry studio roles); grows with CoA practice, BIM expertise and project portfolio.",
@@ -458,7 +542,7 @@
    "elig": "10+2 with Physics, Chemistry and Mathematics (usually at least 60% PCM) and English (usually at least 50%), plus DG Shipping medical and vision standards.",
    "desc": "Train for ship navigation, cargo handling and bridge watch-keeping as a deck officer. Marine engineering and naval architecture have their own cards.",
    "path": "Deck Cadet, Third Officer, Second Officer, Chief Officer, Captain; shipping-company and port roles.",
-   "pay": "₹4–12+ LPA (tax-exempt NRI status when sailing ≥182 days outside India; varies by vessel type and shipping company).",
+   "pay": "₹4–12+ LPA (varies by vessel type and shipping company).",
    "why": "A fit if you want a global maritime career, can handle months at sea and meet strict eyesight/medical standards.",
    "demand": "Global shipping relies on trained officers; always secure company sponsorship before joining a pre-sea course.",
    "institutes": "IMU campuses (Kolkata, Navi Mumbai, Chennai, Kochi), Tolani Maritime Institute, other DG Shipping-approved institutes",
@@ -555,10 +639,10 @@
    "id": "bpt",
    "n": "BPT / BOT (Physio & Occupational Therapy)",
    "full": "Bachelor of Physiotherapy (BPT) / Bachelor of Occupational Therapy (BOT)",
-   "yrs": "4.5",
-   "exam": "State CETs (MHT-CET, IPU CET, BCECE), CUET-UG, SVNIRTAR NILD CET, NEET-UG (in select states)",
+   "yrs": "5",
+   "exam": "NEET-UG (required from 2026-27), then state or institute counselling; SVNIRTAR NILD CET and CUET-UG where still offered",
    "elig": "10+2 with Physics, Chemistry, and Biology (PCB).",
-   "desc": "Clinical rehabilitation for movement, orthopaedics, neurology, sports injuries and functional independence (4 yrs + 6-month internship).",
+   "desc": "Clinical rehabilitation for movement, orthopaedics, neurology, sports injuries and functional independence (5 years including internship under the 2026 rules).",
    "path": "Hospital physiotherapist/occupational therapist, sports team physio, neuro/paediatric rehab specialist, independent clinic, MPT/MOT.",
    "pay": "₹2.8–5.5 LPA",
    "why": "A fit if you like anatomy, biomechanics and helping patients recover mobility and daily independence after injury or illness.",
@@ -606,10 +690,10 @@
    "id": "boptom",
    "n": "B.Optom (Optometry)",
    "full": "Bachelor of Optometry",
-   "yrs": "4",
-   "exam": "AIIMS Paramedical Entrance, CUET-UG, state CETs, university entrance",
+   "yrs": "5",
+   "exam": "NEET-UG (required from 2026-27); institute tests and counselling",
    "elig": "10+2 with Physics, Chemistry, and Biology/Mathematics (PCB or PCM).",
-   "desc": "Clinical eye-care profession covering refraction, contact lenses, low-vision rehabilitation, binocular vision and ocular diagnostics (3 yrs + 1 yr internship).",
+   "desc": "Clinical eye-care profession covering refraction, contact lenses, low-vision rehabilitation, binocular vision and ocular diagnostics (5 years under the 2026 rules).",
    "path": "Clinical Optometrist at eye hospitals (LVPEI, Sankara Nethralaya, AIIMS), optical retail chains (Titan, Lenskart), lens MNCs (Essilor, Zeiss), independent practice.",
    "pay": "₹2.8–5.5 LPA",
    "why": "Good if you want a patient-facing healthcare profession with regular hours, combining optics, diagnostics and clinical care.",
@@ -1355,14 +1439,14 @@
    "n": "B.Sc / B.A. Film, Cinema & Direction",
    "full": "Bachelor of Film & Television Production / B.Sc Cinema (Direction, Cinematography, Art Direction, Sound & Editing)",
    "yrs": "3–4",
-   "exam": "FTII / SRFTI JET, CUET-UG, JNAFAU / St. Xavier’s / state & institute entrance tests",
+   "exam": "CUET-UG, JNAFAU / St. Xavier’s / state & institute entrance tests",
    "elig": "10+2 in any stream (Physics preferred for Sound Recording & Engineering at PG level).",
    "desc": "Hands-on training in film direction, screenplay writing, digital cinematography, production design (art direction) and editing.",
    "path": "Film/OTT director, cinematographer (DoP), art director / production designer, film editor, sound designer, ad-film producer.",
    "pay": "₹3–7 LPA (project-based & studio production roles in Mumbai, Hyderabad, Chennai, Bengaluru, Delhi).",
    "why": "Ideal if you want to master the technical and visual craft of cinema, OTT series, documentaries and commercial production.",
    "demand": "OTT streaming platforms, regional cinema and digital ad production have expanded crew and creative roles.",
-   "institutes": "FTII Pune, SRFTI Kolkata, MCRC Jamia Millia Islamia (PG), St. Xavier’s Kolkata/Mumbai, JNAFAU Hyderabad, MGR Film & TV Institute Chennai",
+   "institutes": "MCRC Jamia Millia Islamia (PG), St. Xavier’s Kolkata/Mumbai, JNAFAU Hyderabad, MGR Film & TV Institute Chennai",
    "cbseRef": "CBSE #72, #74, #75, #80",
    "type": "Degree",
    "kind": "degree"
@@ -2677,7 +2761,7 @@
    "f": "Arts, Media & Social Sciences",
    "dur": "1–3 years",
    "elig": "Bachelor’s degree in any discipline.",
-   "exam": "CUET-PG (IIMC, MCRC Jamia, ACJ), FTII / SRFTI JET (Joint Entrance Test).",
+   "exam": "CUET-PG (IIMC and others), MCRC Jamia and ACJ entrance processes, FTII / SRFTI JET (Joint Entrance Test).",
    "demand": "Premier entry route into national broadcast/digital journalism, corporate PR & advertising leadership, and mainstream/OTT filmmaking.",
    "salary": "₹4–10 LPA",
    "why": "Many of India’s top journalists, PR heads and filmmakers completed any UG degree first and then specialised at IIMC, MCRC Jamia, ACJ, FTII or MICA.",
@@ -3393,7 +3477,17 @@
   "bsiiser": "Admission channels change; confirm on the IISER, NISER and NEST sites.",
   "nda": "Army wing is open to any stream; Air Force and Naval wings need PCM. Check the UPSC notice for age and medical rules.",
   "ca": "Professional qualifications are regulated by ICAI, ICSI and ICMAI, not universities.",
-  "bed": "Check the NCTE and NTA NCET notices for the current ITEP rules."
+  "bed": "Check the NCTE and NTA NCET notices for the current ITEP rules.",
+  "bpt": "A UGC notification of August 2026 raised the minimum for physiotherapy and occupational therapy from 4.5 to 5 years. NCAHP has also made NEET-UG a requirement from 2026-27. Earlier batches follow their old rules, so confirm with the college.",
+  "boptom": "A UGC notification of August 2026 raised the minimum from 4 to 5 years, and NCAHP has made NEET-UG a requirement from 2026-27. Confirm with the college which rules your batch follows.",
+  "bmlt": "NCAHP has notified new curricula for allied health courses. Duration and entry rules, including NEET-UG (already named for dialysis technology), may differ from what is shown. Check with the college.",
+  "bimaging": "NCAHP has notified new curricula for allied health courses. Duration and entry rules, including NEET-UG (already named for dialysis technology), may differ from what is shown. Check with the college.",
+  "bahs": "NCAHP has notified new curricula for allied health courses. Duration and entry rules, including NEET-UG (already named for dialysis technology), may differ from what is shown. Check with the college.",
+  "bnut": "NCAHP names NEET-UG for its nutrition and dietetics programme from 2026-27. Home Science degrees may follow other routes, so check which kind of course you are applying to.",
+  "bapsy": "A four-year Bachelor of Psychology (B.Psy) is now listed under the 2026 allied health degrees. Check whether a college offers that or a B.A./B.Sc.",
+  "bsw": "A four-year Bachelor of Medical and Psychiatric Social Work is now listed under the 2026 allied health degrees, separate from the BSW.",
+  "bfilm": "FTII Pune and SRFTI Kolkata are not listed here: their film courses are for graduates, so they come after a bachelor's degree.",
+  "med_bed": "A one-year B.Ed. for some graduates has been proposed by NCTE. Check that it is actually offered before planning around it."
  },
  "prog": {
   "btech": [

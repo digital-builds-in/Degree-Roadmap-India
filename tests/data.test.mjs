@@ -27,3 +27,17 @@ test('every source is complete', () => {
 test('lapsed membership routes are not offered as admission routes', () => {
   for (const x of all) assert.doesNotMatch(x.exam, /AMAeSI/, x.id);
 });
+
+const card = id => all.find(x => x.id === id);
+
+test('rule changes checked on 30 Dec 2026 stay applied', () => {
+  assert.doesNotMatch(card('barch').elig, /\(PCM\)/);
+  assert.equal(card('bpt').yrs, '5');
+  assert.equal(card('boptom').yrs, '5');
+  assert.doesNotMatch(card('bfilm').exam + card('bfilm').institutes, /FTII|SRFTI/);
+});
+
+test('every card has the fields the page shows', () => {
+  for (const x of db.degrees) for (const f of ['n', 'full', 'yrs', 'exam', 'elig', 'desc', 'pay']) assert.ok(x[f], `${x.id}: ${f}`);
+  for (const x of db.masters) for (const f of ['n', 'full', 'dur', 'exam', 'elig', 'salary']) assert.ok(x[f], `${x.id}: ${f}`);
+});
