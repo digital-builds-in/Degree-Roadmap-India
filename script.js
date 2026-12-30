@@ -325,7 +325,7 @@
     for (const [d, ms] of Object.entries(PROG)) for (const m of ms) { if (!MG.has(m) || !DG.has(d)) continue; if (!REV.has(m)) REV.set(m, []); REV.get(m).push(d); }
     const streamsOf = id => ST.map((_, i) => i).filter(i => ST[i].cats.some(c => c.ids.includes(id)));
     const mstreamsOf = id => MST.map((_, i) => i).filter(i => MST[i].cats.some(c => c.ids.includes(id)));
-    const NOTICE = 'Salary (LPA) and demand are indicative estimates, not guarantees. Eligibility, duration and entrance exams change every year, so confirm on the official NTA, university, regulator or professional-body notice before applying.' + (UPDATED ? ' Updated ' + UPDATED + '.' : '');
+    const NOTICE = 'Salary (LPA) and demand are unverified estimates with no recorded source. Eligibility, duration and entrance exams change every year, so confirm on the official NTA, university, regulator or professional-body notice before applying.' + (UPDATED ? ' Updated ' + UPDATED + '.' : '');
     const ELIG_NOTE = DB.eligNote || 'Eligibility follows general UGC/AICTE national norms; specific university rules apply.';
 
     /* ---------- journey: remembers what you explored (retention) ---------- */
@@ -446,13 +446,24 @@
     /* ----- structured detail layout: hero header, key-fact tiles, titled sections ----- */
     const splitTop = str => { const out = []; let depth = 0, cur = ''; for (const ch of String(str || '')) { if (ch === '(') depth++; if (ch === ')') depth = Math.max(0, depth - 1); if (ch === ',' && !depth) { out.push(cur.trim()); cur = ''; } else cur += ch; } if (cur.trim()) out.push(cur.trim()); return out; };
     const sec = (icon, title, ...kids) => E('section', { class: 'dsec' }, E('h3', {}, E('span', { class: 'ic', 'aria-hidden': 'true', text: icon }), title), ...kids);
-    const fact = (label, value) => E('div', { class: 'fact' }, E('h5', { text: label }), E('p', { text: value }));
+    const fact = (label, value) => E('div', { class: 'fact' }, E('h4', { text: label }), E('p', { text: value }));
     const factBox = (...f) => E('div', { class: 'factbox' }, ...f.filter(Boolean));
     const pills = str => E('ul', { class: 'pills' }, ...splitTop(str).map(x => E('li', { text: x })));
     const tile = (icon, value, label) => E('div', { class: 'tile' }, E('span', { class: 'ti', 'aria-hidden': 'true', text: icon }), E('b', { text: value }), E('small', { text: label }));
     const head = (title, full, badges, color, tiles) => {
       const h = E('header', { class: 'dhead' }, E('div', { class: 'badges' }, ...badges), E('h2', { id: 'dlgTitle', tabindex: '-1', text: title }), E('p', { class: 'full', text: full }));
       tint(h, color); return [h, E('div', { class: 'tiles' }, ...tiles)];
+    };
+
+    /* ----- provenance: show only what a source actually confirms ----- */
+    const sourcesFor = (id, exam) => (DB.sources || []).filter(s => (s.entries || []).includes(id) || (s.examMatch && new RegExp(s.examMatch).test(exam)));
+    const sourcesSec = (id, exam) => {
+      const list = sourcesFor(id, exam);
+      return sec('🔎', 'Sources and checks',
+        list.length ? E('ul', { class: 'srclist' }, ...list.map(s => E('li', {},
+          /^https:\/\//.test(s.url) ? E('a', { href: s.url, target: '_blank', rel: 'noopener noreferrer', text: s.name }) : s.name,
+          E('p', { text: s.confirms }), E('small', { text: 'Checked ' + s.checked + '. Applies to ' + s.year + '. ' + s.limits }))))
+          : E('p', { text: 'No source has been checked for this card yet. Confirm every detail with the admitting university or regulator.' }));
     };
 
     function degreeView(id) {
@@ -470,13 +481,13 @@
         sec('🏛️', 'Where to study', pills(d.institutes)),
         sec('📈', 'Career & outlook', E('div', { class: 'grid' },
           ccard('Demand & opportunities', E('p', { text: d.demand }), E('p', { text: 'Pathways: ' + d.path })),
-          ccard('Indicative salary in India', E('p', { class: 'salary', text: d.pay })),
+          ccard('Salary estimate (unverified)', E('p', { class: 'salary', text: d.pay })),
           ccard('Why pursue this?', E('p', { text: d.why })),
           NOTES[id] && ccard('Good to know', E('p', { text: NOTES[id] })))),
         sec('❓', 'Questions students often ask',
           E('div', { class: 'qa' },
             E('details', { open: '' }, E('summary', { text: 'Which Class 12 subjects and entrance exam do I need?' }), E('p', { text: d.elig + ' Selection route: ' + d.exam })),
-            E('details', {}, E('summary', { text: 'What can I realistically earn and do afterwards?' }), E('p', { text: 'Indicative entry pay: ' + d.pay + ' Typical roles: ' + d.path + ' ' + d.demand })),
+            E('details', {}, E('summary', { text: 'What can I realistically earn and do afterwards?' }), E('p', { text: 'Unverified entry pay estimate: ' + d.pay + ' Typical roles: ' + d.path + ' ' + d.demand })),
             E('details', {}, E('summary', { text: 'Which streams can apply?' }), E('p', { text: 'Listed under: ' + sIdx.map(i => ST[i].n).join(', ') + '. Always check the subject prerequisites in the official prospectus.' })),
             (d.kind === 'degree' && /^[34]/.test(d.yrs)) ? E('details', {}, E('summary', { text: 'How does this connect to a Master\'s under NEP 2020?' }), E('p', { text: 'After a 3-year bachelor\'s you usually join a 2-year Master\'s. A 4-year Honours / Research degree may make you eligible for a 1-year Master\'s or direct PhD entry at many universities (the UGC norm is about 75% aggregate). Rules vary by university.' })) : null)),
       ];
@@ -484,7 +495,8 @@
       nodes.push(sec('🗺️', d.kind === 'pathway' ? 'Listed under (tap to see it in the map)' : 'Open to students from (tap to see it in the map)',
         E('div', { class: 'chips' }, ...sIdx.map(i => chip(ST[i].e + ' ' + ST[i].n, () => { closeDlg(false); showTab(0); flowB.go(i, id); }, ST[i].c)))),
         sec('⚖️', 'Compare with other degrees', E('div', { class: 'chips' }, cb)),
-        d.cbseRef && E('p', { class: 'ref' }, E('b', { text: 'Compendium reference: ' }), d.cbseRef),
+        d.cbseRef && E('p', { class: 'ref' }, E('b', { text: 'Compendium number (not checked): ' }), d.cbseRef),
+        sourcesSec(id, d.exam),
         E('p', { class: 'note', text: NOTICE }));
       return { nodes };
     }
@@ -499,22 +511,24 @@
         sec('🏛️', 'Where to study', pills(m.institutes)),
         sec('📈', 'Career & outlook', E('div', { class: 'grid' },
           ccard('Demand & opportunities', E('p', { text: m.demand }), E('p', { text: 'Typical pathways: ' + m.paths })),
-          ccard('Indicative salary in India', E('p', { class: 'salary', text: m.salary })),
+          ccard('Salary estimate (unverified)', E('p', { class: 'salary', text: m.salary })),
           ccard('Why pursue this?', E('p', { text: m.why })))),
         sec('❓', 'Questions students often ask', E('div', { class: 'qa' },
           E('details', { open: '' }, E('summary', { text: 'Which bachelor\'s degrees make me eligible?' }), E('p', { text: m.elig })),
-          E('details', {}, E('summary', { text: 'What is the entrance route and post-PG pay?' }), E('p', { text: 'Entrance: ' + m.exam + ' Indicative pay: ' + m.salary + ' Career paths: ' + m.paths })))),
+          E('details', {}, E('summary', { text: 'What is the entrance route and post-PG pay?' }), E('p', { text: 'Entrance: ' + m.exam + ' Unverified pay estimate: ' + m.salary + ' Career paths: ' + m.paths })))),
       ];
       if (routes.length) nodes.push(sec('🎓', 'Common bachelor\'s routes into this', E('div', { class: 'chips' }, ...routes.map(did => chip(DG.get(did).n, () => openView(() => degreeView(did)), ST[streamsOf(did)[0]] && ST[streamsOf(did)[0]].c)))));
       if (sIdx.length) nodes.push(sec('🗺️', 'Show it in the Master\'s map', E('div', { class: 'chips' }, ...sIdx.map(i => chip(MST[i].e + ' ' + MST[i].n, () => { closeDlg(false); showTab(1); flowM.go(i, id); }, MST[i].c)))));
-      if (m.cbseRef) nodes.push(E('p', { class: 'ref' }, E('b', { text: 'Reference: ' }), m.cbseRef));
+      if (m.cbseRef) nodes.push(E('p', { class: 'ref' }, E('b', { text: 'Compendium number (not checked): ' }), m.cbseRef));
+      if (NOTES[id]) nodes.push(sec('💡', 'Good to know', E('p', { text: NOTES[id] })));
+      nodes.push(sourcesSec(id, m.exam));
       nodes.push(E('p', { class: 'note', text: ELIG_NOTE + ' ' + NOTICE }));
       return { nodes };
     }
 
     function compareView() {
       const L = [...cmp].map(id => DG.get(id)).filter(Boolean);
-      const R = [['Full name', d => d.full], ['Type', d => d.type], ['Duration', d => years(d.yrs)], ['10+2 eligibility', d => d.elig], ['Entrance', d => d.exam], ['Indicative salary', d => d.pay], ['Demand', d => d.demand], ['Pathways', d => d.path], ['Key institutes', d => d.institutes], ['Open to', d => streamsOf(d.id).map(i => ST[i].n).join(', ')], ['Next steps', d => (PROG[d.id] || []).filter(m => MG.has(m)).map(m => MG.get(m).n).join(', ') || 'Not mapped']];
+      const R = [['Full name', d => d.full], ['Type', d => d.type], ['Duration', d => years(d.yrs)], ['10+2 eligibility', d => d.elig], ['Entrance', d => d.exam], ['Salary estimate (unverified)', d => d.pay], ['Demand', d => d.demand], ['Pathways', d => d.path], ['Key institutes', d => d.institutes], ['Open to', d => streamsOf(d.id).map(i => ST[i].n).join(', ')], ['Next steps', d => (PROG[d.id] || []).filter(m => MG.has(m)).map(m => MG.get(m).n).join(', ') || 'Not mapped']];
       const heads = L.map(d => {
         const rm = E('button', { class: 'rm', type: 'button', text: 'Remove', 'aria-label': 'Remove ' + d.n + ' from comparison' });
         rm.addEventListener('click', () => {
@@ -754,7 +768,7 @@
 
     /* ---------- static text driven by data ---------- */
     document.querySelectorAll('[data-count]').forEach(el => { el.textContent = el.getAttribute('data-count') === 'degrees' ? DEG.length : MAS.length; });
-    $('#updated').textContent = (UPDATED ? 'Last reviewed ' + UPDATED + '. ' : '') + 'All figures are indicative and sourced from public career compendiums.';
+    $('#updated').textContent = (UPDATED ? 'Last reviewed ' + UPDATED + '. ' : '') + 'Salary and demand figures are unverified estimates.';
     $('#eligNote').textContent = 'Master\'s programmes commonly take 1–2 years (many Indian ones take 2). ' + ELIG_NOTE;
     document.querySelectorAll('.step').forEach((s, i) => s.style.setProperty('--i', i % 3));
     syncTray(); renderJourney();
