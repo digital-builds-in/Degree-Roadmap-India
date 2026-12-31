@@ -1,5 +1,5 @@
 {
- "updated": "30 Dec 2026",
+ "updated": "31 Dec 2026",
  "sources": [
   {
    "id": "jee",
@@ -156,6 +156,211 @@
    "checked": "2026-12-30",
    "confirms": "JAM is an entrance exam for postgraduate science programmes at IITs.",
    "limits": "Does not confirm which paper or degree subjects a programme accepts."
+  },
+  {
+   "id": "nmc-gmer",
+   "name": "National Medical Commission: Graduate Medical Education Regulations 2023",
+   "url": "https://nmc.org.in/storage/cms/rules-regulation-nmc/G83KmfBTvRKFfp99s6Vvjuuw3gJ7WM2ZP28Z3Zhk.pdf",
+   "entries": [
+    "mbbs"
+   ],
+   "year": "2023",
+   "checked": "2026-12-31",
+   "confirms": "MBBS needs 10+2 with Physics, Chemistry, Biology or Biotechnology and English, and the NEET-UG qualifying score.",
+   "limits": "Later amendments were not checked. Does not confirm institutes, pay or demand."
+  },
+  {
+   "id": "odisha-bds",
+   "name": "Government of Odisha: medical and dental counselling 2025",
+   "url": "https://cdnbbsr.s3waas.gov.in/s36832a7b24bc06775d02b7406880b93fc/uploads/2025/07/2025072281.pdf",
+   "entries": [
+    "bds"
+   ],
+   "year": "2025",
+   "checked": "2026-12-31",
+   "confirms": "BDS needs Physics, Chemistry, Biology and English with NEET-UG, and the PCB minimum marks.",
+   "limits": "One state only. Does not confirm the course length; check the Dental Council of India."
+  },
+  {
+   "id": "vci",
+   "name": "Veterinary Council of India: All-India Quota bulletin 2026-27",
+   "url": "https://vci.dahd.gov.in/sites/default/files/News%20update/CompositIBAY2026-27.pdf",
+   "entries": [
+    "bvsc"
+   ],
+   "year": "2026-27",
+   "checked": "2026-12-31",
+   "confirms": "Subjects, minimum marks, age, NEET and the 5.5-year length including internship.",
+   "limits": "Covers the All-India Quota; state quota rules can differ."
+  },
+  {
+   "id": "inc",
+   "name": "Indian Nursing Council: eligibility criteria",
+   "url": "https://indiannursingcouncil.org/eligibility-criteria",
+   "entries": [
+    "bscn"
+   ],
+   "year": "undated",
+   "checked": "2026-12-31",
+   "confirms": "PCB and English with 45%, and a minimum age of 17.",
+   "limits": "Does not list reserved-category relaxation or entrance exams."
+  },
+  {
+   "id": "josaa",
+   "name": "JoSAA 2026 admission rules",
+   "url": "https://cdnbbsr.s3waas.gov.in/s313111c20aee51aeb480ecbd988cd8cc9/uploads/2026/06/20260601632081678.pdf",
+   "entries": [
+    "btech"
+   ],
+   "year": "2026",
+   "checked": "2026-12-31",
+   "confirms": "Subject and marks requirements for IITs and the NIT+ system.",
+   "limits": "Does not cover private colleges or state entrance exams."
+  },
+  {
+   "id": "nift",
+   "name": "NIFT: admission information bulletin 2027",
+   "url": "https://www.nift.ac.in/sites/default/files/2026-10/Information%20Bulletin%20-NIFTEE%202027%20-16.10.2026.pdf",
+   "entries": [
+    "bfashion"
+   ],
+   "year": "2027",
+   "checked": "2026-12-31",
+   "confirms": "Eligibility for B.Des and B.FTech, the tests for each, the age limit and the number of campuses.",
+   "limits": "Does not cover NID or private design colleges."
+  },
+  {
+   "id": "nlsiu",
+   "name": "Consortium of NLUs: NLSIU brochure, CLAT 2027",
+   "url": "https://consortiumofnlus.ac.in/clat-2027/nlus/brochure/NLSIU.pdf",
+   "entries": [
+    "law"
+   ],
+   "year": "2027",
+   "checked": "2026-12-31",
+   "confirms": "The five-year course, any stream, and NLSIU minimum marks.",
+   "limits": "One university only. Other universities set their own marks."
+  },
+  {
+   "id": "nda",
+   "name": "UPSC: NDA and NA Examination (I) 2027 notification",
+   "url": "https://www.upsc.gov.in/uploads/2026/09/Notif-NDANA-I-27-Engl-02122027.pdf",
+   "entries": [
+    "nda"
+   ],
+   "year": "2027",
+   "checked": "2026-12-31",
+   "confirms": "Who may apply, age range, subject rules for each wing and training length.",
+   "limits": "Does not cover the Army or Navy direct entry through JEE Main."
+  },
+  {
+   "id": "imu",
+   "name": "Indian Maritime University: course list",
+   "url": "https://www.imu.edu.in/imunew/course-programs?course=2",
+   "entries": [
+    "btech_marine"
+   ],
+   "year": "2024",
+   "checked": "2026-12-31",
+   "confirms": "Four years, PCM 60% and English 50% for IMU marine engineering.",
+   "limits": "Does not list every reserved-category relaxation or other institutes."
+  },
+  {
+   "id": "nchm",
+   "name": "NCHM JEE 2026 information brochure",
+   "url": "https://nchm.gov.in/sites/default/files/2025-12/NCHM-JEE%202026%20Brochure.pdf",
+   "entries": [
+    "bhm"
+   ],
+   "year": "2026",
+   "checked": "2026-12-31",
+   "confirms": "10+2 with English and the three-year B.Sc. through NCHM JEE.",
+   "limits": "Does not cover four-year or private hotel management courses."
+  },
+  {
+   "id": "icai",
+   "name": "ICAI: questions about the CA course",
+   "url": "https://icai-call-sahayata.icai.org/wp-content/uploads/2025/03/About-CA-Course-Oro-FAQ.pdf",
+   "entries": [
+    "ca"
+   ],
+   "year": "2025",
+   "checked": "2026-12-31",
+   "confirms": "The CA route can be started through the Foundation exam after Class 12.",
+   "limits": "Does not confirm total duration, which depends on passing attempts."
+  },
+  {
+   "id": "icsi",
+   "name": "ICSI: restructured CSEET announcement",
+   "url": "https://www.icsi.edu/media/webmodules/ANNOUNCEMENT_RESTRUCTURED_CSEET.pdf",
+   "entries": [
+    "ca"
+   ],
+   "year": "2025",
+   "checked": "2026-12-31",
+   "confirms": "CS entry needs 10+2 passed or appearing.",
+   "limits": "Does not confirm total duration."
+  },
+  {
+   "id": "icmai",
+   "name": "ICMAI: CMA prospectus (2022 syllabus)",
+   "url": "https://cdn.icmai.in/upload/students/Syllabus2022/CMA_Prospectus_Syllabus_2022.pdf",
+   "entries": [
+    "ca"
+   ],
+   "year": "2022",
+   "checked": "2026-12-31",
+   "confirms": "CMA Foundation and the training requirement.",
+   "limits": "Does not confirm total duration."
+  },
+  {
+   "id": "du-law",
+   "name": "University of Delhi: BA LLB / BBA LLB bulletin",
+   "url": "https://admission.uod.ac.in/userfiles/downloads/2026/30042026_Bulletin-of-Information_BA-LLB-BBA-LLB_compressed.pdf",
+   "entries": [
+    "law"
+   ],
+   "year": "2026-27",
+   "checked": "2026-12-31",
+   "confirms": "Delhi University admits to its five-year law courses through CLAT.",
+   "limits": "Covers Delhi University only."
+  },
+  {
+   "id": "ipm-iims",
+   "name": "Careers360: IIMs offering the five-year programme (Ministry statement)",
+   "url": "https://news.careers360.com/seven-iims-offer-5-year-integrated-programme-in-management-dual-degree-and-exit-options-government/amp",
+   "entries": [
+    "ipm"
+   ],
+   "year": "2025",
+   "checked": "2026-12-31",
+   "confirms": "Indore, Rohtak, Ranchi, Shillong, Amritsar, Jammu and Bodh Gaya offer five-year programmes.",
+   "limits": "News report of July 2025, not an IIM page. Does not confirm entrance tests."
+  },
+  {
+   "id": "nin",
+   "name": "ICMR-National Institute of Nutrition: courses",
+   "url": "https://nin.res.in/training.html",
+   "entries": [
+    "bnut",
+    "mpt_maslp"
+   ],
+   "year": "2026",
+   "checked": "2026-12-31",
+   "confirms": "NIN lists postgraduate and doctoral courses, with no bachelor's degree.",
+   "limits": "Check the current prospectus."
+  },
+  {
+   "id": "dgca-proposal",
+   "name": "PilotCareer: status of the DGCA stream proposal",
+   "url": "https://www.pilotcareer.in/flight-school-india/arts-student-pilot-india/",
+   "entries": [
+    "bscav"
+   ],
+   "year": "2026",
+   "checked": "2026-12-31",
+   "confirms": "The proposal to admit other streams was not yet in force as of July 2026.",
+   "limits": "Secondary page, not a DGCA notification."
   }
  ],
  "degrees": [
@@ -165,7 +370,7 @@
    "full": "Bachelor of Technology / Bachelor of Engineering (Computer Science, Mechanical, Civil, Electrical, ECE)",
    "yrs": "4",
    "exam": "JEE Main & Advanced, BITSAT, VITEEE, MHT-CET, KCET, WBJEE, CUET-UG",
-   "elig": "10+2 with Physics, Chemistry, and Mathematics (PCM); AICTE also permits select bridge subjects in specific branches.",
+   "elig": "IITs require 10+2 with Physics, Chemistry and Mathematics. NITs and the other JoSAA institutes accept Physics and Mathematics with Chemistry, Biology, Biotechnology or a technical vocational subject. Both also need 75% (65% SC/ST/PwD) or a board top-20-percentile rank. Other colleges set their own rules.",
    "desc": "Design, build and improve software, hardware, machines, civil infrastructure or electrical systems.",
    "path": "Software engineer, core mechanical/civil/electrical engineer, embedded systems engineer, PSU technical officer (via GATE).",
    "pay": "₹3.5–10 LPA (entry-level median across tiers); ₹12–30+ LPA at premier IITs/NITs/IIITs/BITS.",
@@ -256,7 +461,7 @@
    "pay": "₹3.5–7.5 LPA",
    "why": "Choose it if you want to build healthcare technology, diagnostic machines and rehabilitative devices.",
    "demand": "Growing domestic MedTech manufacturing and hospital infrastructure across India.",
-   "institutes": "IIT BHU Varanasi, IIT Bombay, IIT Madras, Osmania University Hyderabad, BMSCE Bengaluru, Govt. Model Engg College Kochi",
+   "institutes": "IIT BHU Varanasi, IIT Hyderabad, NIT Rourkela, Osmania University Hyderabad, BMSCE Bengaluru, Govt. Model Engg College Kochi",
    "cbseRef": "CBSE #7, #21",
    "type": "Degree",
    "kind": "degree"
@@ -486,7 +691,7 @@
    "id": "bpharm",
    "n": "B.Pharm / Pharm.D",
    "full": "Bachelor of Pharmacy (4 yrs) / Doctor of Pharmacy Integrated (6 yrs)",
-   "yrs": "4",
+   "yrs": "4–6",
    "exam": "State CETs (MHT-CET, KCET, WBJEE, GUJCET), CUET-UG, BITSAT, GPAT (for PG)",
    "elig": "10+2 with Physics, Chemistry, and Mathematics OR Biology (PCM or PCB).",
    "desc": "Study drug discovery, pharmacology, pharmaceutics, medicinal chemistry, clinical pharmacy and drug regulation.",
@@ -556,7 +761,7 @@
    "full": "Bachelor of Medicine and Bachelor of Surgery",
    "yrs": "5.5",
    "exam": "NEET-UG (National Eligibility cum Entrance Test)",
-   "elig": "10+2 with Physics, Chemistry, Biology/Biotechnology and English (minimum 50% PCB for General, 40% for reserved categories).",
+   "elig": "10+2 with Physics, Chemistry, Biology/Biotechnology and English, plus the NEET-UG qualifying score. NMC's 2023 rules state no separate Class 12 percentage, but some state counselling documents still print 50% PCB (40% reserved), so check your counselling brochure.",
    "desc": "Train in modern science-supported clinical medicine, diagnostics, pharmacology, surgery and patient care (4.5 yrs + 1 yr internship).",
    "path": "Medical Officer, hospital resident, general practitioner, or specialist/super-specialist via NEET-PG / INI-CET (MD/MS/DNB).",
    "pay": "Indicatively ₹6–12 LPA for junior resident / medical officer roles; varies by state and hospital.",
@@ -573,7 +778,7 @@
    "full": "Bachelor of Dental Surgery",
    "yrs": "5",
    "exam": "NEET-UG",
-   "elig": "10+2 with Physics, Chemistry, Biology and English (NEET-UG qualified).",
+   "elig": "10+2 with Physics, Chemistry, Biology and English, NEET-UG qualified. State counselling rules ask for 50% in PCB (40% for SC/ST and some other categories).",
    "desc": "Clinical training in oral diagnosis, dental surgery, orthodontics, prosthodontics, periodontics and cosmetic dentistry (4 yrs + 1 yr internship).",
    "path": "Dental surgeon in hospitals/corporate chains, private dental clinic owner, Armed Forces Dental Corps, MDS specialisation or MPH.",
    "pay": "₹2.5–6 LPA (early salaried associate roles); established clinical practice or MDS increases earnings.",
@@ -607,7 +812,7 @@
    "full": "Bachelor of Veterinary Science and Animal Husbandry",
    "yrs": "5.5",
    "exam": "NEET-UG (15% VCI All-India Quota & most states), State Veterinary CETs",
-   "elig": "10+2 with Physics, Chemistry, Biology and English.",
+   "elig": "10+2 with Physics, Chemistry, Biology and English. The VCI All-India Quota asks for 50% (47.5% for SC/ST and some other categories) and a minimum age of 17.",
    "desc": "Study animal medicine, surgery, livestock production, zoonotic disease control and companion-animal clinical care (4.5 yrs + 1 yr internship).",
    "path": "Government Veterinary Officer, small-animal pet clinic veterinarian, dairy/poultry/pharma sector veterinarian, wildlife vet, M.V.Sc.",
    "pay": "₹4–7.5 LPA (strong demand in state animal husbandry departments and urban pet healthcare).",
@@ -711,7 +916,7 @@
    "exam": "AIIMS/PGIMER Paramedical, CUET-UG, state paramedical CETs",
    "elig": "10+2 with Physics, Chemistry, and Biology (PCB).",
    "desc": "Perform clinical pathology, biochemistry, microbiology, haematology and molecular diagnostics (PCR/ELISA) on patient samples.",
-   "path": "Medical lab technologist, molecular diagnostics specialist, quality manager in diagnostic chains (Dr. Lal PathLabs, Metropolis, SRL) and hospital labs.",
+   "path": "Medical lab technologist, molecular diagnostics specialist, quality manager in diagnostic chains (Dr. Lal PathLabs, Metropolis, Agilus, formerly SRL) and hospital labs.",
    "pay": "₹2.2–4.5 LPA",
    "why": "A fit if you are careful, systematic and interested in clinical diagnostics and laboratory instrumentation.",
    "demand": "Diagnostics is the backbone of modern medicine; hospital accreditation (NABL/NABH) requires qualified MLT graduates.",
@@ -749,7 +954,7 @@
    "pay": "₹3–6 LPA",
    "why": "Ideal if you want to work in the healthcare sector in management, operations and administration rather than clinical surgery.",
    "demand": "Expanding corporate hospital networks and health-insurance coverage create steady administrative openings.",
-   "institutes": "TISS Mumbai, AIIMS (MHA), Kasturba Medical College Manipal, IIHMR, Symbiosis (SIHS) Pune, Devi Ahilya Vishwavidyalaya Indore",
+   "institutes": "TISS Mumbai, AIIMS (MHA, PG), Kasturba Medical College Manipal, IIHMR, Symbiosis (SIHS) Pune, Devi Ahilya Vishwavidyalaya Indore",
    "cbseRef": "CBSE #93",
    "type": "Degree",
    "kind": "degree"
@@ -783,7 +988,7 @@
    "pay": "₹2.5–5 LPA",
    "why": "Choose it if you enjoy biochemistry, food science and helping people manage health through evidence-based nutrition.",
    "demand": "Hospital clinical dietitian roles require recognised internships (IDA RD exam); sports and corporate wellness are also growing.",
-   "institutes": "National Institute of Nutrition (NIN) Hyderabad, Lady Irwin College (DU), IHE (DU), SNDT Mumbai, CFTRI Mysuru (PG), Banasthali Vidyapith",
+   "institutes": "National Institute of Nutrition (NIN) Hyderabad (PG), Lady Irwin College (DU), IHE (DU), SNDT Mumbai, CFTRI Mysuru (PG), Banasthali Vidyapith",
    "cbseRef": "CBSE #103, #110",
    "type": "Degree",
    "kind": "degree"
@@ -864,7 +1069,7 @@
    "exam": "CUET-UG, university entrance or merit",
    "elig": "10+2 in any stream (Science, Commerce or Humanities).",
    "desc": "Study human cognition, developmental psychology, mental health, psychometrics, organisational behaviour and rehabilitation.",
-   "path": "School/career counsellor (after PG Diploma), HR & organisational development, user research; RCI Clinical/Rehabilitation Psychologist requires M.Phil/M.Psy.",
+   "path": "School/career counsellor (after PG Diploma), HR & organisational development, user research; RCI Clinical/Rehabilitation Psychologist needs an RCI-recognised postgraduate clinical qualification (RCI is renaming the M.Phil as a Master's, so check its current notices).",
    "pay": "₹2.8–5.5 LPA",
    "why": "A fit if you are curious about human behaviour, research methods and empathy. Note that clinical practice requires RCI-recognised postgraduate training.",
    "demand": "Growing demand in schools, corporate wellbeing, UX research and hospitals.",
@@ -1150,14 +1355,14 @@
    "n": "IPM (5-Yr BBA + MBA)",
    "full": "Integrated Programme in Management (5-Year Dual BBA + MBA)",
    "yrs": "5",
-   "exam": "IPMAT (IIM Indore, IIM Rohtak), JIPMAT (IIM Jammu, IIM Bodh Gaya). Verify the current list of participating IIMs.",
+   "exam": "IPMAT (IIM Indore, IIM Rohtak), JIPMAT (IIM Jammu, IIM Bodh Gaya); IIM Ranchi, Shillong and Amritsar also run five-year programmes, so check each one for its test.",
    "elig": "10+2 in any stream (minimum 60% marks; strong Quantitative Aptitude & Verbal Ability).",
    "desc": "Direct post-12th entry into an Indian Institute of Management (IIM) combining 3 years of liberal/management foundations with 2 years of MBA.",
    "path": "Management consultant, investment banking, product management, brand manager, operations & strategy leadership.",
    "pay": "₹12–25+ LPA at top IIMs (Indore/Rohtak) upon completing the 5-year MBA; ₹7–14 LPA at newer institutes.",
    "why": "Choose it if you are certain about a management career right after 12th and have compared the 5-year IIM fee (₹20–35 Lakh) and education loan options.",
    "demand": "Graduates sit in the same final MBA placement pool as CAT-entry PGP students at the respective IIM.",
-   "institutes": "IIM Indore, IIM Rohtak, IIM Jammu, IIM Bodh Gaya",
+   "institutes": "IIM Indore, IIM Rohtak, IIM Ranchi, IIM Shillong, IIM Amritsar, IIM Jammu, IIM Bodh Gaya",
    "cbseRef": "CBSE #87, #88, #98",
    "type": "Integrated",
    "kind": "degree"
@@ -1276,7 +1481,7 @@
    "pay": "₹2.8–6 LPA",
    "why": "Ideal if you are passionate about ancient civilisations, heritage monuments, museums and preserving cultural artefacts.",
    "demand": "Specialised openings in ASI, National/State Museums, INTACH, private art galleries and auction houses (after M.A. Museology/Conservation).",
-   "institutes": "BHU Varanasi, MSU Baroda, Deccan College Pune, University of Madras, National Museum Institute (NMI) New Delhi, Pt. Deendayal Upadhyaya Institute of Archaeology (ASI)",
+   "institutes": "BHU Varanasi, MSU Baroda, Deccan College Pune, University of Madras, Indian Institute of Heritage (formerly National Museum Institute), Pt. Deendayal Upadhyaya Institute of Archaeology (ASI)",
    "cbseRef": "CBSE #55, #56, #57, #59, #60",
    "type": "Degree",
    "kind": "degree"
@@ -1310,7 +1515,7 @@
    "pay": "₹3–6 LPA",
    "why": "Choose it to work on climate resilience, emergency preparedness and environmental safety policy.",
    "demand": "Expanding roles in state disaster management authorities (SDMAs), infrastructure resilience and ESG risk consulting.",
-   "institutes": "TISS Mumbai (PG), JNU (PG), GGSIPU Delhi, Pondicherry University, IGNOU, Tata Institute of Social Sciences",
+   "institutes": "TISS Mumbai (PG), JNU (PG), GGSIPU Delhi, Pondicherry University, IGNOU",
    "cbseRef": "CBSE #121",
    "type": "Degree",
    "kind": "degree"
@@ -1490,8 +1695,8 @@
    "n": "Integrated Law (BA / BBA / B.Com / B.Sc LLB)",
    "full": "5-Year Integrated B.A. LL.B., BBA LL.B., B.Com LL.B. or B.Sc LL.B. (Hons)",
    "yrs": "5",
-   "exam": "CLAT (NLUs), AILET (NLU Delhi), CUET-UG (BHU/AU/DU), MHCET Law, SLAT",
-   "elig": "10+2 in any stream; minimum marks as per Bar Council of India and each university or exam brochure.",
+   "exam": "CLAT (NLUs and Delhi University), AILET (NLU Delhi), CUET-UG (BHU and some other universities), MHCET Law, SLAT",
+   "elig": "10+2 in any stream. Minimum marks depend on the university (NLSIU asks for 45%, or 40% for SC/ST), so check each brochure.",
    "desc": "5-year integrated legal education combining humanities, management, commerce or science with constitutional, corporate and criminal law.",
    "path": "Litigation advocate (after AIBE), Tier-1 corporate law firm associate, in-house legal counsel, Judicial Services (PCS-J), JAG Officer (Armed Forces), policy.",
    "pay": "₹12–18+ LPA at top NLUs in Tier-1 corporate law firms; ₹3.5–7 LPA in mid-size firms/in-house; litigation grows with practice.",
@@ -1531,7 +1736,7 @@
    "pay": "₹4.5–12 LPA",
    "why": "A fit if you love psychology, digital interfaces, wireframing in Figma and testing prototypes with real users.",
    "demand": "Strong hiring across SaaS, fintech, e-commerce and global tech product teams; portfolio quality is decisive.",
-   "institutes": "IDC IIT Bombay, IIT Guwahati, IIT Delhi, NID Ahmedabad/Bengaluru, IIITDM Jabalpur, MIT ID Pune, Srishti Manipal",
+   "institutes": "IDC IIT Bombay, IIT Guwahati, IIT Delhi, NID Ahmedabad, IIITDM Jabalpur, MIT ID Pune, Srishti Manipal",
    "cbseRef": "CBSE #81, #82",
    "type": "Degree",
    "kind": "degree"
@@ -1558,14 +1763,14 @@
    "n": "B.Des Fashion / B.FTech (NIFT)",
    "full": "B.Des (Fashion, Textile, Knitwear, Leather, Accessory, Fashion Comm) or B.FTech (Apparel Production)",
    "yrs": "4",
-   "exam": "NIFT Entrance Exam (GAT + CAT + Situation Test via NTA), NID DAT",
-   "elig": "10+2 in any stream for B.Des; 10+2 with PCM is mandatory for B.FTech (Bachelor of Fashion Technology).",
+   "exam": "NIFT Entrance Exam via NTA (B.Des: GAT, CAT and Situation Test; B.FTech: GAT), NID DAT",
+   "elig": "B.Des: 10+2 in any stream. B.FTech: 10+2 with Mathematics, or a listed diploma. NIFT also sets an age limit of under 24 on 1 August (5 years more for SC/ST/PwD).",
    "desc": "Create fashion collections, textile prints, luxury accessories and fashion media (B.Des) or manage garment manufacturing technology (B.FTech).",
    "path": "Fashion designer, textile designer, fashion buyer & merchandiser, apparel production technologist, fashion stylist & art director.",
    "pay": "₹3.5–8 LPA",
    "why": "A fit if you want to combine creative aesthetics with textile science, merchandising, supply-chain deadlines and retail markets.",
    "demand": "India’s domestic fashion e-commerce, retail chains and global apparel export houses actively recruit NIFT/NID graduates.",
-   "institutes": "NIFT (New Delhi, Mumbai, Bengaluru, Chennai, Hyderabad, Kolkata, Gandhinagar & 18 campuses), NID Ahmedabad, Pearl Academy",
+   "institutes": "NIFT (New Delhi, Mumbai, Bengaluru, Chennai, Hyderabad, Kolkata, Gandhinagar & 20 campuses in all), NID Ahmedabad, Pearl Academy",
    "cbseRef": "CBSE #82",
    "type": "Degree",
    "kind": "degree"
@@ -1701,7 +1906,7 @@
    "pay": "₹3–6.5 LPA",
    "why": "High social impact and strong employability as CBSE and courts mandate qualified RCI Special Educators in every school.",
    "demand": "Mandatory appointment of RCI-registered Special Educators across government and private schools has created strong demand.",
-   "institutes": "NIEPMD Chennai, NIEPID Secunderabad, AYJNISHD Mumbai, NIVH Dehradun, PDUNIPPD Delhi, BHU, Jamia Millia Islamia, GGSIPU",
+   "institutes": "NIEPMD Chennai, NIEPID Secunderabad, AYJNISHD Mumbai, NIEPVD (formerly NIVH) Dehradun, PDUNIPPD Delhi, BHU, Jamia Millia Islamia, GGSIPU",
    "cbseRef": "CBSE #63, #65",
    "type": "Diploma / Cert",
    "kind": "pathway"
@@ -1762,7 +1967,7 @@
    "n": "B.Tech Marine Engineering",
    "full": "Bachelor of Technology / Engineering in Marine Engineering",
    "yrs": "4",
-   "exam": "IMU-CET, JEE Advanced (for IITs), TMI/MANET entrance + DG Shipping Medical",
+   "exam": "IMU-CET, TMI/MANET entrance + DG Shipping Medical",
    "elig": "10+2 with Physics, Chemistry, and Mathematics (PCM ≥ 60%) and English (≥ 50%).",
    "desc": "Design, operate and maintain ship propulsion plants, marine boilers, turbines and auxiliary ocean machinery.",
    "path": "Marine Engine Cadet → Fourth Engineer → Chief Engineer on merchant vessels, shipyard superintendent, offshore oil & gas engineer.",
@@ -1973,7 +2178,7 @@
    "pay": "₹3–6.5 LPA",
    "why": "A rare, fascinating career blending art history, studio craft and conservation chemistry.",
    "demand": "Growing private museums (MAP Bengaluru, NMACC Mumbai, Kiran Nadar Museum), INTACH conservation labs and heritage foundations.",
-   "institutes": "National Museum Institute (NMI) New Delhi, NRLC Lucknow, Delhi Institute of Heritage Research & Management (DIHRM), MSU Baroda, Kala Bhavana Visva-Bharati, Jiwaji University",
+   "institutes": "Indian Institute of Heritage (formerly National Museum Institute), NRLC Lucknow, Delhi Institute of Heritage Research & Management (DIHRM), MSU Baroda, Kala Bhavana Visva-Bharati, Jiwaji University",
    "cbseRef": "CBSE #56, #57, #59",
    "type": "Degree",
    "kind": "degree"
@@ -2725,7 +2930,7 @@
   {
    "id": "mapsy",
    "n": "M.A. / M.Sc Psychology & RCI Clinical/Rehab PG",
-   "full": "M.A. / M.Sc Applied/Counselling Psychology + RCI M.Phil / M.Psy (Clinical & Rehabilitation Psychology) or PG Dip in School Counselling",
+   "full": "M.A. / M.Sc Applied/Counselling Psychology + RCI-recognised Clinical / Rehabilitation Psychology qualification or PG Dip in School Counselling",
    "f": "Arts, Media & Social Sciences",
    "dur": "2 years (+ 1–2 yrs for RCI Clinical/Rehab licence)",
    "elig": "Bachelor’s degree (Psychology preferred or mandatory depending on university).",
@@ -2782,7 +2987,7 @@
    "salary": "₹4–8.5 LPA",
    "why": "Essential specialist qualification for curating museums, restoring heritage monuments and managing national archives/libraries.",
    "paths": "Archaeologist (ASI), Museum Curator, Art Conservator, Archivist (National Archives of India), Academic Librarian.",
-   "institutes": "Pt. Deendayal Upadhyaya Institute of Archaeology (ASI), National Museum Institute (NMI) Delhi, National Archives of India, BHU, MSU Baroda, Deccan College Pune, DU",
+   "institutes": "Pt. Deendayal Upadhyaya Institute of Archaeology (ASI), Indian Institute of Heritage (formerly National Museum Institute), National Archives of India, BHU, MSU Baroda, Deccan College Pune, DU",
    "cbseRef": "CBSE #55, #56, #57, #59, #60, #108",
    "varies": false
   },
@@ -3467,10 +3672,10 @@
  ],
  "notes": {
   "btech_aero": "The Aeronautical Society of India associate membership (AMAeSI) is not listed as a route here: it is not treated as equivalent to a B.E./B.Tech for people who registered after 31 May 2013.",
-  "btech": "Official JEE / AICTE entry is 10+2 PCM; some bridge routes exist for specific branches.",
+  "btech": "The subject and marks rules differ between IITs, NITs and other colleges. Check the brochure for the exam you are taking.",
   "barch": "Only Council of Architecture registered graduates can practise as architects.",
   "mbbs": "NEET-UG is the single national entrance. Check NMC rules for current eligibility.",
-  "bscav": "DGCA pilot licensing needs 10+2 Physics and Mathematics and a Class 1 medical; it is separate from the degree.",
+  "bscav": "DGCA pilot licensing needs 10+2 Physics and Mathematics and a Class 1 medical; it is separate from the degree. DGCA has proposed opening the CPL to other streams; as of mid-2026 this was still awaiting government approval, so check the current rule.",
   "beco": "Delhi University and several top programmes require Mathematics at 10+2.",
   "bpharm": "Open to PCM and PCB students; check Pharmacy Council of India approval.",
   "law": "Check each exam brochure; CLAT, AILET and others have different eligibility.",
