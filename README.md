@@ -4,6 +4,8 @@ An interactive web application helping students explore bachelor's and master's 
 
 **Live site:** https://digital-builds-in.github.io/Degree-Roadmap-India/
 
+It currently lists 110 bachelor's pathways and 56 master's and PG routes.
+
 ## Features
 
 - **Degree Map by Stream**: Interactive visualization of pathways categorized by subject streams (PCM, PCB, Commerce, Humanities).
@@ -49,3 +51,7 @@ npx http-server -p 8080
 ```
 
 Then visit `http://localhost:8080` in your browser.
+
+## Licence
+
+Licensed under the [MIT License](LICENSE).
