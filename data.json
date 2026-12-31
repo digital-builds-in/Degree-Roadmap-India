@@ -361,6 +361,91 @@
    "checked": "2026-12-31",
    "confirms": "The proposal to admit other streams was not yet in force as of July 2026.",
    "limits": "Secondary page, not a DGCA notification."
+  },
+  {
+   "id": "nid-bdes",
+   "name": "NID: B.Des admissions handbook",
+   "url": "https://admissions.nid.edu/NIDA2026/download/BDes_AdmissionsHandbook2026-27.pdf",
+   "entries": [
+    "bdes",
+    "buiux"
+   ],
+   "year": "2026-27",
+   "checked": "2026-12-31",
+   "confirms": "B.Des intake is at Ahmedabad, Andhra Pradesh, Haryana, Madhya Pradesh and Assam; any Class 12 stream may apply.",
+   "limits": "Age limits and seat numbers change each year."
+  },
+  {
+   "id": "uceed",
+   "name": "IIT Bombay: UCEED eligibility",
+   "url": "https://www.uceed.iitb.ac.in/2027/eligibility-admission.html",
+   "entries": [
+    "bdes"
+   ],
+   "year": "2027-28",
+   "checked": "2026-12-31",
+   "confirms": "Which institutes accept any stream and which need science subjects.",
+   "limits": "Covers UCEED institutes only."
+  },
+  {
+   "id": "iimr-ipm",
+   "name": "IIM Ranchi: IPM admission criteria",
+   "url": "https://iimranchi.ac.in/media/2026/02/IPM_Admission_Criteria-2026-31.pdf",
+   "entries": [
+    "ipm"
+   ],
+   "year": "2026-31 batch",
+   "checked": "2026-12-31",
+   "confirms": "IIM Ranchi uses the IPMAT score conducted by IIM Indore.",
+   "limits": "Covers IIM Ranchi only."
+  },
+  {
+   "id": "itep-iitbbs",
+   "name": "IIT Bhubaneswar: ITEP eligibility",
+   "url": "https://www.iitbbs.ac.in/wp-content/uploads/2026/02/Eligibility_criteria_ITEP_26-27.pdf",
+   "entries": [
+    "bed"
+   ],
+   "year": "2026-27",
+   "checked": "2026-12-31",
+   "confirms": "Entry through NCET, with 60%, 55% or 50% minimum marks by category.",
+   "limits": "One institute only; others differ."
+  },
+  {
+   "id": "rie-itep",
+   "name": "RIE Mysuru: admission notification",
+   "url": "https://riemysore.ac.in/sites/default/files/2026-02/admission%20notification%202026-27.pdf",
+   "entries": [
+    "bed"
+   ],
+   "year": "2026-27",
+   "checked": "2026-12-31",
+   "confirms": "The four-year ITEP at Regional Institutes of Education admits through NCET.",
+   "limits": "Does not cover other courses at these institutes."
+  },
+  {
+   "id": "aiims-nursing",
+   "name": "Careers360: AIIMS B.Sc Nursing eligibility",
+   "url": "https://medicine.careers360.com/articles/aiims-bsc-nursing-eligibility-criteria",
+   "entries": [
+    "bscn"
+   ],
+   "year": "2026",
+   "checked": "2026-12-31",
+   "confirms": "AIIMS subject, marks and age requirements.",
+   "limits": "Secondary page, not the AIIMS prospectus."
+  },
+  {
+   "id": "nda-2027",
+   "name": "FreeJobAlert: UPSC NDA I 2027 notification summary",
+   "url": "https://www.freejobalert.com/articles/upsc-nda-na-i-2027-notification-3086939",
+   "entries": [
+    "nda"
+   ],
+   "year": "2027",
+   "checked": "2026-12-31",
+   "confirms": "Army wing takes any stream; Air Force and Naval wings need PCM; unmarried men and women may apply.",
+   "limits": "Secondary page, not the UPSC notice."
   }
  ],
  "degrees": [
@@ -829,7 +914,7 @@
    "full": "Bachelor of Science in Nursing",
    "yrs": "4",
    "exam": "AIIMS B.Sc Nursing entrance, NEET-UG or state / university nursing entrance (varies by state and institute).",
-   "elig": "10+2 with Physics, Chemistry, Biology and English (minimum 45% in PCBE as per Indian Nursing Council).",
+   "elig": "10+2 with Physics, Chemistry, Biology and English (minimum 45% in PCBE as per Indian Nursing Council). AIIMS asks for 55% (50% SC/ST) and a minimum age of 17.",
    "desc": "Clinical and critical-care nursing education regulated by the Indian Nursing Council (INC).",
    "path": "Nursing Officer (AIIMS NORCET / Central & State Hospitals), Military Nursing Service (MNS), ICU/OT nurse, international nursing (NCLEX/OET), M.Sc Nursing.",
    "pay": "₹3–8 LPA in India (AIIMS NORCET central government nursing officers start around ₹7–8.5 LPA); higher abroad.",
@@ -1355,7 +1440,7 @@
    "n": "IPM (5-Yr BBA + MBA)",
    "full": "Integrated Programme in Management (5-Year Dual BBA + MBA)",
    "yrs": "5",
-   "exam": "IPMAT (IIM Indore, IIM Rohtak), JIPMAT (IIM Jammu, IIM Bodh Gaya); IIM Ranchi, Shillong and Amritsar also run five-year programmes, so check each one for its test.",
+   "exam": "IPMAT Indore (IIM Indore; IIM Ranchi also uses this score), IPMAT Rohtak, JIPMAT (IIM Jammu, IIM Bodh Gaya). IIM Shillong and Amritsar also run five-year programmes, so check their tests.",
    "elig": "10+2 in any stream (minimum 60% marks; strong Quantitative Aptitude & Verbal Ability).",
    "desc": "Direct post-12th entry into an Indian Institute of Management (IIM) combining 3 years of liberal/management foundations with 2 years of MBA.",
    "path": "Management consultant, investment banking, product management, brand manager, operations & strategy leadership.",
@@ -1713,13 +1798,13 @@
    "full": "Bachelor of Design in Industrial, Product, Transportation, Ceramic, Toy or Footwear & Accessory Design",
    "yrs": "4",
    "exam": "UCEED (IITs), NID DAT (NIDs), NIFT Entrance, FDDI AIST, CUET-UG",
-   "elig": "10+2 in any stream (some IIT B.Des programmes require PCM or specific stream criteria—check UCEED brochure).",
+   "elig": "10+2 in any stream for NID and for B.Des at IIT Bombay, Delhi, Hyderabad and Indore. IIT Guwahati and IIT Roorkee need Physics, Chemistry and Mathematics; IIITDM Jabalpur needs Physics, Chemistry and Mathematics or Biology.",
    "desc": "Human-centred design of physical products, consumer electronics, automobiles, furniture, footwear and lifestyle accessories.",
    "path": "Industrial designer, product designer, footwear & accessory designer, packaging & retail experience designer, design strategist.",
    "pay": "₹4.5–12 LPA (IIT/NID B.Des placements often range from ₹8–18+ LPA).",
    "why": "Choose it if you enjoy sketching, prototyping, ergonomics, materials and solving real user problems.",
    "demand": "High demand across consumer hardware, automotive, D2C lifestyle brands and digital product companies.",
-   "institutes": "IIT Bombay (IDC), IIT Delhi, IIT Guwahati, IIT Hyderabad, IIITDM Jabalpur, NID (Ahmedabad, Andhra Pradesh, Haryana, MP, Assam), NIFT, FDDI Noida",
+   "institutes": "IIT Bombay (IDC), IIT Delhi, IIT Guwahati, IIT Hyderabad, IIT Indore, IIT Roorkee, IIITDM Jabalpur, NID (Ahmedabad, Andhra Pradesh, Haryana, MP, Assam), NIFT, FDDI Noida",
    "cbseRef": "CBSE #82",
    "type": "Degree",
    "kind": "degree"
@@ -1865,8 +1950,8 @@
    "n": "ITEP (4-Yr Integrated B.A./B.Sc./B.Com. B.Ed.)",
    "full": "Integrated Teacher Education Programme (4-Year Dual-Major Bachelor’s + B.Ed. under NEP 2020)",
    "yrs": "4",
-   "exam": "NCET (National Common Entrance Test by NTA), RIE CEE",
-   "elig": "10+2 in relevant stream (Science for B.Sc.B.Ed, Humanities for B.A.B.Ed, Commerce for B.Com.B.Ed).",
+   "exam": "NCET (National Common Entrance Test by NTA)",
+   "elig": "10+2 in relevant stream (Science for B.Sc.B.Ed, Humanities for B.A.B.Ed, Commerce for B.Com.B.Ed). Each institute sets its own subject and marks rules; IIT Bhubaneswar, for example, asks for 60% (55% OBC, 50% SC/ST/PwD).",
    "desc": "NCTE’s flagship 4-year dual-major degree preparing teachers for Foundational, Preparatory, Middle and Secondary stages, saving 1 year over B.A.+B.Ed.",
    "path": "TGT/PGT/PRT School Teacher in KVS, NVS, State Govt & private schools (after clearing CTET/STET), curriculum designer, ed-tech specialist.",
    "pay": "₹3.5–7.5 LPA (Central Govt KVS/NVS teachers start around ₹6–8 LPA under 7th CPC).",
@@ -3692,7 +3777,8 @@
   "bapsy": "A four-year Bachelor of Psychology (B.Psy) is now listed under the 2026 allied health degrees. Check whether a college offers that or a B.A./B.Sc.",
   "bsw": "A four-year Bachelor of Medical and Psychiatric Social Work is now listed under the 2026 allied health degrees, separate from the BSW.",
   "bfilm": "FTII Pune and SRFTI Kolkata are not listed here: their film courses are for graduates, so they come after a bachelor's degree.",
-  "med_bed": "A one-year B.Ed. for some graduates has been proposed by NCTE. Check that it is actually offered before planning around it."
+  "med_bed": "A one-year B.Ed. for some graduates has been proposed by NCTE. Check that it is actually offered before planning around it.",
+  "bds": "Dental education is now regulated by the National Dental Commission. A 5.5-year structure was circulated as a draft in 2022, so confirm the duration that applies to your batch."
  },
  "prog": {
   "btech": [
