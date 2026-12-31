@@ -47,3 +47,11 @@ test('every card has the fields the page shows', () => {
   for (const x of db.degrees) for (const f of ['n', 'full', 'yrs', 'exam', 'elig', 'desc', 'pay']) assert.ok(x[f], `${x.id}: ${f}`);
   for (const x of db.masters) for (const f of ['n', 'full', 'dur', 'exam', 'elig', 'salary']) assert.ok(x[f], `${x.id}: ${f}`);
 });
+
+test('review corrections of 31 Dec 2026 stay applied', () => {
+  assert.match(card('law').exam, /CLAT \(NLUs and Delhi University\)/);
+  assert.match(card('ipm').institutes, /Ranchi.*Shillong.*Amritsar/);
+  assert.doesNotMatch(card('btech_marine').exam, /JEE Advanced/);
+  assert.equal(card('bpharm').yrs, '4–6');
+  for (const x of all) assert.doesNotMatch(x.institutes, /\(NMI\)|Tata Institute of Social Sciences/, x.id);
+});
