@@ -55,3 +55,9 @@ test('review corrections of 31 Dec 2026 stay applied', () => {
   assert.equal(card('bpharm').yrs, '4–6');
   for (const x of all) assert.doesNotMatch(x.institutes, /\(NMI\)|Tata Institute of Social Sciences/, x.id);
 });
+
+test('second review corrections stay applied', () => {
+  assert.match(card('bdes').elig, /IIT Guwahati and IIT Roorkee need Physics/);
+  assert.doesNotMatch(card('bed').exam, /RIE CEE/);
+  assert.match(card('ipm').exam, /IIM Ranchi also uses this score/);
+});
