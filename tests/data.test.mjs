@@ -37,6 +37,12 @@ test('rule changes checked on 30 Dec 2026 stay applied', () => {
   assert.doesNotMatch(card('bfilm').exam + card('bfilm').institutes, /FTII|SRFTI/);
 });
 
+test('eligibility corrections of 31 Dec 2026 stay applied', () => {
+  assert.match(card('bfashion').elig, /B\.FTech: 10\+2 with Mathematics/);
+  assert.match(card('btech').elig, /Biotechnology/);
+  assert.doesNotMatch(card('mbbs').elig, /\(minimum 50%/);
+});
+
 test('every card has the fields the page shows', () => {
   for (const x of db.degrees) for (const f of ['n', 'full', 'yrs', 'exam', 'elig', 'desc', 'pay']) assert.ok(x[f], `${x.id}: ${f}`);
   for (const x of db.masters) for (const f of ['n', 'full', 'dur', 'exam', 'elig', 'salary']) assert.ok(x[f], `${x.id}: ${f}`);
